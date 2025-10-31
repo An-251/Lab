@@ -1,0 +1,26 @@
+// Biến màu dùng chung
+$primary: #6c63ff;
+$secondary: #f093fb;
+$danger: #f5576c;
+
+// Mixin dùng chung
+@mixin card-shadow {
+  box-shadow: 0 4px 16px rgba(0,0,0,0.08);
+}
+
+// Import các file SCSS con
+@import './Profile.scss';
+
+// Style tổng quát cho body
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background: linear-gradient(120deg, $secondary 0%, $primary 100%);
+  min-height: 100vh;
+  margin: 0;
+}
+
+// Style cho các nút chung
+.btn {
+  border-radius: 8px;
+  font-weight: 500;
+}
